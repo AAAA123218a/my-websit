@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Score Clicker</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #0f172a;
+            color: white;
+            text-align: center;
+        }
+
+        .box {
+            margin-top: 120px;
+        }
+
+        h1 {
+            font-size: 40px;
+            color: #38bdf8;
+            text-shadow: 0 0 10px #38bdf8;
+        }
+
+        #score {
+            font-size: 50px;
+            margin: 20px 0;
+            color: #22c55e;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 12px;
+            background: #38bdf8;
+            color: black;
+            transition: 0.2s;
+        }
+
+        .btn:active {
+            transform: scale(0.9);
+        }
+
+        .reset {
+            margin-top: 15px;
+            background: red;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+        <h1>🔥 Score Clicker</h1>
+
+        <div id="score">0</div>
+
+        <button class="btn" onclick="addScore()">กด +1</button><br>
+
+        <button class="btn reset" onclick="resetScore()">รีเซ็ต</button>
+    </div>
+
+    <script>
+        let score = 0;
+
+        function addScore() {
+            score++;
+            document.getElementById("score").innerText = score;
+        }
+
+        function resetScore() {
+            score = 0;
+            document.getElementById("score").innerText = score;
+        }
+    </script>
+
+</body>
+                                                               </html>
